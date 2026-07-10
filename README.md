@@ -14,7 +14,7 @@ The Sniffer is a small add-on board that turns a [Raspberry Pi Pico](https://www
 ### Features
 - **Requires** [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico) (or [Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2))
 - No external supply
-- ≥12V track voltage
+- ≥10V track voltage
 - 3.3V logic level outputs for
   - P track
   - N track
